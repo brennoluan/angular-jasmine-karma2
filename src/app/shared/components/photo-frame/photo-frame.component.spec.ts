@@ -71,4 +71,16 @@ describe(PhotoFrameComponent.name, () => {
       fixture.nativeElement.querySelector('.like-counter');
     expect(element.getAttribute('aria-label')).toBe('0: people liked');
   });
+
+  it(`(D) Should display image with src adn description when bound to properties`, () => {
+    const description = 'some description';
+    const src = 'http://somesite.com/img.jpg';
+    component.src = src;
+    component.description = description;
+    fixture.detectChanges();
+    const element: HTMLImageElement =
+      fixture.nativeElement.querySelector('img');
+    expect(element.getAttribute('src')).toBe(src);
+    expect(element.getAttribute('alt')).toBe(description);
+  });
 });
