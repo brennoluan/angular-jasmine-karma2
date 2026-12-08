@@ -1,5 +1,17 @@
 # NgTest1
 
+Projeto desenvolvido durante o curso [Angular: avançando com testes automatizados](https://cursos.alura.com.br/course/angular-avancando-testes-automatizados) da Alura.
+
+## O que é abordado no curso
+
+- Testar diretivas de maneira escalável
+- Dominar o uso de `fakeAsync`
+- Entender as diferenças entre testes funcionais e de integração com o DOM
+- Saber quando usar o módulo `HttpClientTestingModule`
+- Utilizar mock providers em testes de componentes
+- Testar a acessibilidade de componentes
+- Avançar no uso de Spies
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.0.1.
 
 ## Development server
